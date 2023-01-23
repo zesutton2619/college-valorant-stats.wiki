@@ -6,3 +6,4 @@ A Business Requirement Specification (BRS) document generally consists of the co
 https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis
 
 # My Business Analysis
+The goal of this project is to display statistics in a way that should help win games. 
