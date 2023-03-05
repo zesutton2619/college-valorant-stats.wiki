@@ -1,3 +1,4 @@
+# College Valorant Stats
 # 1. Introduction
 ## 1.1 Business purpose
 The website aims to provide college esports teams a platform to view and analyze their in-game statistics and compare their performance against other college teams.
@@ -67,3 +68,6 @@ The college Valorant stats website must be developed within a defined budget and
 # 8. Appendix
 ## 8.1 Acronyms and abbreviations
 API: Application Programming
+# Wireframe
+![Website Wireframe](https://user-images.githubusercontent.com/93284379/222940866-f1587b44-574f-4fe4-a8c6-c6c68109d69c.png)
+
