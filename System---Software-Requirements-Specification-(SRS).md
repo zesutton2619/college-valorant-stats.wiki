@@ -1,5 +1,4 @@
-# Title
-System/Software Requirements Specification
+# Title: System/Software Requirements Specification
 This document will show the purpose, references, requirements, verification, and appendices of the college valorant stats project. 
 
 # 1. Introduction
